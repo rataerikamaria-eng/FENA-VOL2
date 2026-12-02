@@ -8,7 +8,7 @@
     {
       "asset": "ETH",
       "budgetShareBps": 10000,
-      "trendThresholdBps": 50,
+      "trendThresholdBps": 300,
       "spikeCapBps": 1200,
       "minWaitSec": 120,
       "maxWindowSec": 14400,
